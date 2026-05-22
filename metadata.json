@@ -1,0 +1,6 @@
+{
+  "name": "LinkFlow",
+  "description": "Close the rift linking signals and action with an elegant, interactive video-driven landing page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
